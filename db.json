@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "name": "Laptop",
+      "category": "Electronics",
+      "price": 3509,
+      "id": 1
+    },
+    {
+      "id": 2,
+      "name": "Keyboard",
+      "category": "Accessories",
+      "price": 250
+    },
+    {
+      "id": 3,
+      "name": "Monitor",
+      "category": "Electronics",
+      "price": 1200
+    }
+  ]
+}
