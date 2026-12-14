@@ -1,0 +1,38 @@
+.app {
+  max-width: 700px;
+  margin: 0 auto;
+  font-family: sans-serif;
+}
+
+.naglowek {
+  text-align: center;
+  padding: 16px;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.karta {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+}
+
+.karta-naucziczel {
+  background: #fff3cd;
+  border-color: #e0a800;
+}
+
+.karta-naucziczel h3 {
+  font-weight: 900;
+}
+
+.szczegoly {
+  margin-top: 8px;
+  border-top: 1px dashed #aaa;
+  padding-top: 8px;
+}
