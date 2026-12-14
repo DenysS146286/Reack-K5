@@ -1,0 +1,120 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "login": "student",
+      "haslo": "student",
+      "rola": "user",
+      "imie": "Jan Kowalski"
+    },
+    {
+      "id": 2,
+      "login": "admin",
+      "haslo": "admin",
+      "rola": "admin",
+      "imie": "Administrator"
+    }
+  ],
+  "zajecia": [
+    {
+      "id": 1,
+      "przedmiot": "Programowanie 3",
+      "typ": "wykład",
+      "prowadzacy": "dr Nowak",
+      "sala": "A101",
+      "dzien": "Poniedziałek",
+      "godzOd": "08:00",
+      "godzDo": "09:30"
+    },
+    {
+      "id": 2,
+      "przedmiot": "Programowanie 3",
+      "typ": "laboratorium",
+      "prowadzacy": "mgr Wiśniewski",
+      "sala": "L12",
+      "dzien": "Poniedziałek",
+      "godzOd": "10:00",
+      "godzDo": "11:30"
+    },
+    {
+      "id": 3,
+      "przedmiot": "Sieci komputerowe",
+      "typ": "wykład",
+      "prowadzacy": "dr hab. Lewandowski",
+      "sala": "A203",
+      "dzien": "Wtorek",
+      "godzOd": "12:00",
+      "godzDo": "13:30"
+    },
+    {
+      "id": 4,
+      "przedmiot": "Matematyka dyskretna",
+      "typ": "ćwiczenia",
+      "prowadzacy": "dr Zielińska",
+      "sala": "B15",
+      "dzien": "Środa",
+      "godzOd": "09:45",
+      "godzDo": "11:15"
+    },
+    {
+      "id": 5,
+      "przedmiot": "Bazy danych",
+      "typ": "laboratorium",
+      "prowadzacy": "mgr Kamiński",
+      "sala": "L07",
+      "dzien": "Czwartek",
+      "godzOd": "14:00",
+      "godzDo": "15:30"
+    }
+  ],
+  "terminy": [
+    {
+      "id": 1,
+      "userId": 1,
+      "tytul": "Kolokwium z list 1-5",
+      "typ": "kolokwium",
+      "przedmiot": "Programowanie 3",
+      "data": "2026-12-18",
+      "opis": "Hooki, props, routing",
+      "wykonane": false
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "tytul": "Egzamin końcowy",
+      "typ": "egzamin",
+      "przedmiot": "Sieci komputerowe",
+      "data": "2027-02-05",
+      "opis": "Model OSI, adresacja IP",
+      "wykonane": false
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "tytul": "Projekt SPA",
+      "typ": "projekt",
+      "przedmiot": "Programowanie 3",
+      "data": "2027-01-20",
+      "opis": "Plany zajęć - część A",
+      "wykonane": false
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "tytul": "Sprawozdanie z lab. 3",
+      "typ": "sprawozdanie",
+      "przedmiot": "Bazy danych",
+      "data": "2026-12-10",
+      "opis": "Zapytania JOIN",
+      "wykonane": true
+    }
+  ],
+  "wiadomosci": [
+    {
+      "imie": "123",
+      "email": "123",
+      "tresc": "123",
+      "id": 1
+    }
+  ]
+}
